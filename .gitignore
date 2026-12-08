@@ -27,3 +27,6 @@ Thumbs.db
 
 # WorkBuddy
 .workbuddy-ai/
+
+# Keep docs/ (GitHub Pages source) in the repo
+!docs/
